@@ -5,5 +5,5 @@
 - [x] Create index.php: Main page with HTML form and PHP to fetch/display tasks
 - [x] Create add_task.php: PHP script to handle form POST and insert into DB
 - [x] Create style.css: CSS for basic styling
-- [ ] Initialize Git repository
-- [ ] Create GitHub repo and push code
+- [x] Initialize Git repository
+- [x] Create GitHub repo and push code
